@@ -1,0 +1,28 @@
+/* Khung chứa tờ giấy A4 */
+.a4-container {
+    width: 210mm;
+    min-height: 297mm; /* Đảm bảo chiều cao tối thiểu của 1 trang A4 */
+    padding: 20mm 15mm 20mm 30mm; /* Lề trái 30mm để đóng tập */
+    margin: 20px auto;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 13pt;
+    line-height: 2.0; /* Quan trọng: Giãn dòng 2.0 để chữ lấp đầy trang giấy */
+}
+
+p {
+    text-align: justify; /* Căn đều hai bên để trang giấy đầy đặn */
+    margin-bottom: 15px;
+}
+/* Thiết lập cho văn bản hành chính */
+.document-body {
+  line-height: 2.0 !important; /* Độ giãn dòng rộng để lấp đầy trang */
+  text-align: justify; /* Căn đều hai bên */
+  font-size: 13pt;
+}
+
+.document-body p {
+  margin-bottom: 20px; /* Khoảng cách giữa các đoạn văn */
+}

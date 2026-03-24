@@ -1,0 +1,36 @@
+.a4-container {
+    width: 210mm;
+    height: 297mm;
+    padding: 20mm 15mm 20mm 30mm; /* Lề trái 3cm để đóng tập */
+    background: white;
+    margin: 20px auto;
+    position: relative;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    font-family: "Times New Roman", Times, serif;
+    font-size: 13pt;
+    line-height: 1.8; /* Tăng độ giãn dòng để chữ đầy trang */
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.a4-footer {
+    position: absolute;
+    bottom: 10mm;
+    left: 0; right: 0;
+    text-align: center;
+    font-size: 11pt;
+}
+/* src/layouts/A4Page.css */
+.a4-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    /* Dàn đều các đoạn văn bản ra toàn bộ trang giấy */
+    justify-content: space-between; 
+}
+
+.a4-content p {
+    line-height: 2.0; /* Độ giãn dòng tiêu chuẩn văn bản hành chính */
+    text-align: justify; /* Căn đều hai bên để trông chuyên nghiệp */
+    margin-bottom: 15px;
+}
